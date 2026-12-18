@@ -54,7 +54,6 @@ The application lets a farmer:
 After changing `.env.local`, stop the server with **Ctrl + C** and run `npm run dev` again.
 
 ## Get a Gemini API key
-
 1. Visit <https://aistudio.google.com/apikey>.
 2. Sign in with your Google account.
 3. Create an API key in a Google AI Studio project.
